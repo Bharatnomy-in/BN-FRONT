@@ -6,3 +6,5 @@ ENV_aqi-days-by-category_2015-to-2026_MH_BNY_DIST,CAR,2026-11-24: not in variabl
 ENG_power-station-generation-co2_2017-18-to-2025-26_MH_BNY_DIST,EPM,2026-11-24: not in variables.csv; CEA station generation and CO2 by district (EPM-EMISSIONS)
 ENG_fly-ash-power-stations_FY2025-26_MH_BNY_DIST,EPM,2026-11-24: not in variables.csv; CEA fly ash by coal plant and district (EPM-EMISSIONS)
 WAT_odf-plus-villages_2022-to-2026_STATES_MOJS_DIST,CAR,"2026-11-24: not in variables.csv; Swachh Bharat (Grameen) ODF Plus villages (CAR-WATER), same lens as rural tap water"
+ENG_solar-pv-output-monthly_1999-to-2018_STATES_BNY_DIST,EPM,2026-12-01: monthly potential PV output by district (EPM-RENEW); same lens as the annual solar resource table
+HOU_household-amenities-hh14_2011_MH_ORGI_DIST,EPM,"2026-12-01: shipped for household energy access (lighting source, cooking fuel; EPM-ACCESS), although HH-14 also covers housing and water"

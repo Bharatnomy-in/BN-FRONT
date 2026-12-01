@@ -47,7 +47,7 @@ Government and third-party source data keep their original terms of use. Tables 
 ## Global Solar Atlas 2.0 (Solargis, for the World Bank / ESMAP), India country GIS data, long-term averages of daily totals (`India_GISdata_LTAy_AvgDailyTotals_GlobalSolarAtlas-v2_GEOTIFF`). Irradiation and PV output cover 1999-2018, air temperature 1994-2018. CC BY 4.0
 
 - **Link:** https://globalsolaratlas.info/download/india (file list: https://api.globalsolaratlas.info/download/India; no login)
-- **Used in:** `ENG_solar-resource_1999-to-2018_MH_BNY_DIST`
+- **Used in:** `ENG_solar-pv-output-monthly_1999-to-2018_MH_BNY_DIST`, `ENG_solar-resource_1999-to-2018_MH_BNY_DIST`
 
 ## Global Wind Atlas 3 (Technical University of Denmark, DTU, with the World Bank / ESMAP), mean power density and mean wind speed at 100 m on a 250 m grid; modelled from ERA5 reanalysis for 2008-2017, downscaled with WRF and WAsP. Licence CC BY 4.0 (see globalwindatlas.info)
 
@@ -83,6 +83,11 @@ Government and third-party source data keep their original terms of use. Tables 
 
 - **Link:** https://firms.modaps.eosdis.nasa.gov/country/ (files `data/country/modis/<year>/modis_<year>_India.csv`)
 - **Used in:** `ENV_active-fires_2001-to-2025_MH_BNY_DIST`
+
+## Office of the Registrar General & Census Commissioner, India (ORGI), Census of India 2011, Houselisting and Housing Census, table HH-14 "Percentage of households to total households by amenities and assets" (one file per district, `HLPCA-27<district code>-2011_H14_census.xlsx`)
+
+- **Link:** https://censusindia.gov.in/nada/index.php/catalog (catalog ids 9795-9829; e.g. Nagpur: https://censusindia.gov.in/nada/index.php/catalog/9803)
+- **Used in:** `HOU_household-amenities-hh14_2011_MH_ORGI_DIST`
 
 ## World Resources Institute (WRI), Global Power Plant Database v1.3.0 (released June 2021). Licence CC BY 4.0. WRI compiled it from CEA (capacity data year 2019 for 492 plants), Wiki-Solar, CDM project documents and company sources; the `source` column names each one.
 

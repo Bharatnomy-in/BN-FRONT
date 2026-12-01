@@ -15,3 +15,5 @@ ENG_solar-resource_1999-to-2018_STATES_BNY_DIST,Energy: solar resource and poten
 CLM_wind-resource-100m_2008-to-2017_STATES_BNY_DIST,Energy: wind power density at 100 m
 WAT_odf-plus-villages_2022-to-2026_STATES_MOJS_DIST,Sanitation: Swachh Bharat (Grameen) ODF Plus villages (added 2026-11-24)
 WAT_tap-water-connections-rural_2026-10_STATES_MOJS_DIST,Water: Jal Jeevan Mission rural tap water coverage
+ENG_solar-pv-output-monthly_1999-to-2018_STATES_BNY_DIST,Energy: potential solar PV output by calendar month (added 2026-12-01)
+HOU_household-amenities-hh14_2011_MH_ORGI_DIST,"Energy access: Census 2011 main source of lighting and cooking fuel, with all HH-14 amenities (added 2026-12-01)"
